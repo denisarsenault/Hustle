@@ -1,8 +1,8 @@
 //
 //  View+Ext.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 5/21/21.
+//  Created by Denis Arsenault on 5/21/25.
 //
 
 import SwiftUI

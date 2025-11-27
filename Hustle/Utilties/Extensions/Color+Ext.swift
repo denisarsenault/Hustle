@@ -1,8 +1,8 @@
 //
 //  Color+Ext.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 5/19/21.
+//  Created by Denis Arsenault on 5/19/25.
 //
 
 import SwiftUI

@@ -1,8 +1,8 @@
 //
 //  ProfileSheetView.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 7/15/21.
+//  Created by Denis Arsenault on 7/15/25.
 //
 
 import SwiftUI

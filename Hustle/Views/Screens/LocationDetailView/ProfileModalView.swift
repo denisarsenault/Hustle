@@ -1,8 +1,8 @@
 //
 //  ProfileModalView.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 6/13/21.
+//  Created by Denis Arsenault on 6/13/25.
 //
 
 import SwiftUI

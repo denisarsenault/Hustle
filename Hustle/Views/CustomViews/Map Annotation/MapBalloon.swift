@@ -1,8 +1,8 @@
 //
 //  MapBalloon.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 7/2/21.
+//  Created by Denis Arsenault on 7/2/25.
 //
 
 import SwiftUI

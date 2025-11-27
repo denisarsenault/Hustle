@@ -1,8 +1,8 @@
 //
 //  HapticManager.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 7/17/21.
+//  Created by Denis Arsenault on 7/17/25.
 //
 
 import UIKit

@@ -1,8 +1,8 @@
 //
 //  XDismissButton.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 9/30/25.
+//  Created by Denis Arsenault on 9/30/25.
 //
 
 import SwiftUI

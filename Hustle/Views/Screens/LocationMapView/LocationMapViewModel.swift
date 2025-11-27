@@ -1,8 +1,8 @@
 //
 //  LocationMapViewModel.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 5/26/21.
+//  Created by Denis Arsenault on 5/26/25.
 //
 
 import MapKit

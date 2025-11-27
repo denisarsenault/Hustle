@@ -1,8 +1,8 @@
 //
 //  LocationDetailView.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 5/20/21.
+//  Created by Denis Arsenault on 5/20/25.
 //
 
 import SwiftUI

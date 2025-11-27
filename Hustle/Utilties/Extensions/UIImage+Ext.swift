@@ -1,8 +1,8 @@
 //
 //  UIImage+Ext.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 6/2/21.
+//  Created by Denis Arsenault on 6/2/25.
 //
 
 import CloudKit

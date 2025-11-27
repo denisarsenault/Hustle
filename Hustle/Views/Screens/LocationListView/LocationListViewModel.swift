@@ -1,8 +1,8 @@
 //
 //  LocationListViewModel.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 6/30/21.
+//  Created by Denis Arsenault on 6/30/25.
 //
 
 import CloudKit

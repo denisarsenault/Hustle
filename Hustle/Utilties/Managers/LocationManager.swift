@@ -1,8 +1,8 @@
 //
 //  LocationManager.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 5/29/21.
+//  Created by Denis Arsenault on 5/29/25.
 //
 
 import Foundation

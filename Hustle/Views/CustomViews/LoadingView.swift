@@ -1,8 +1,8 @@
 //
 //  LoadingView.swift
-//  DubDubGrub
+//  Hustle
 //
-//  Created by Sean Allen on 6/5/21.
+//  Created by Denis Arsenault on 6/5/25.
 //
 
 import SwiftUI
